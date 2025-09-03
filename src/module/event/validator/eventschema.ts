@@ -37,8 +37,6 @@ const eventSchema = Joi.object({
       'any.required': 'Date is required'
     }),
   time: Joi.string()
-    .pattern(/^([0-1]?[0-9]|2[0-3]):[0-5][0-9]$/)
-    .message('Please provide a valid time in HH:MM format')
     .required()
     .messages({
       'string.empty': 'Time is required'

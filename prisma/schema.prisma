@@ -29,9 +29,11 @@ model Event {
   eventTitle          String
   description         String
   category            String
-  date                String
-  time                String
+  date                DateTime
+  time                DateTime
   location            String
   organizerName       String
   contactInformation  String
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
 }
