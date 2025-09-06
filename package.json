@@ -9,7 +9,6 @@
     "start": "npx ts-node src/server.ts",
     "build": "tsc",
     "tunnel": "ngrok http 8000"
-
   },
   "dependencies": {
     "@prisma/client": "^6.15.0",
@@ -41,5 +40,16 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.9.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmadireshad090-art/backend-finder.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ahmadireshad090-art/backend-finder/issues"
+  },
+  "homepage": "https://github.com/ahmadireshad090-art/backend-finder#readme"
 }

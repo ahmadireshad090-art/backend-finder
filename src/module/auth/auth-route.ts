@@ -6,11 +6,12 @@ import {
   updateUser,
   deleteUser,
 } from '@/module/auth/auth-services';
-import { sendcode, verfycode, sendemail } from '@/module/contact/contact-services';
+// import { sendcode, verfycode, sendemail } from '@/module/contact/contact-services';
 import { validateRegistration } from '@/module/auth/auth-services';
 import { validateLogin } from '@/module/auth/auth-services';
 import { validateEmail } from '@/module/auth/auth-services';
 import { validateCode } from '@/module/auth/auth-services';
+import { sendcode, sendemail, verfycode } from '../contact/contacts/contact-Service';
 
 
 const router = express.Router();
